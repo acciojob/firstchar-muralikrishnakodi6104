@@ -1,6 +1,6 @@
 function firstChar(text) {
   // your code here
-	var s = text[0];
+	var s = text[1];
 
 	console.log(s);
 }
