@@ -2,7 +2,7 @@ function firstChar(text) {
   // your code here
 	var s = text[1];
 
-	console.log(s);
+	return s;
 }
 
 // Do not change the code below
