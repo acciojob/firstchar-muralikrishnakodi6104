@@ -1,5 +1,8 @@
 function firstChar(text) {
   // your code here
+	var s = text[0];
+
+	return s;
 }
 
 // Do not change the code below
