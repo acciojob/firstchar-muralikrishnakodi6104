@@ -1,7 +1,11 @@
 function firstChar(text) 
 {
-	const trimmed = text.trimStart();
-	return trimmed.length>0 ? trimmed[0]:"";
+	for(let i=0;i<text.length;i++){
+		if(text[i] == ''){
+			return text[i];
+		}
+	}
+	return '';
 }
 // Do not change the code below
 //Uncomment the following line to show the prompt popup
